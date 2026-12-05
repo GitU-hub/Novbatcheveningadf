@@ -1,0 +1,16 @@
+{
+	"name": "adf-dev-pipeline01",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b83b1655-fae4-4675-a7c7-2b296ef4f959",
+		"tenantId": "7283b253-eb4f-463c-af24-90ce85fcdc1f"
+	}
+}
