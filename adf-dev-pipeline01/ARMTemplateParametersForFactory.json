@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-dev-pipeline01"
+		},
+		"AzureDataLakeStorage1LS_accountKey": {
+			"value": ""
+		},
+		"AzureSqlDatabase1LS_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1LS_properties_typeProperties_url": {
+			"value": "https://devstorageaccount79.dfs.core.windows.net/"
+		},
+		"AzureSqlDatabase1LS_properties_typeProperties_server": {
+			"value": "mydevserver00012.database.windows.net"
+		},
+		"AzureSqlDatabase1LS_properties_typeProperties_database": {
+			"value": "BikeStores"
+		},
+		"AzureSqlDatabase1LS_properties_typeProperties_userName": {
+			"value": "dbadmin"
+		}
+	}
+}
